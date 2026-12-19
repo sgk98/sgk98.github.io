@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research · Shyamgopal Karthik</title>
+  <meta name="description" content="Selected research papers and personal reflections by Shyamgopal Karthik.">
+  <meta name="author" content="Shyamgopal Karthik">
+  <link rel="canonical" href="https://sgk98.github.io/research.html">
+  <meta property="og:url" content="https://sgk98.github.io/research.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Shyamgopal Karthik">
+  <meta property="og:title" content="Research · Shyamgopal Karthik">
+  <meta property="og:description" content="Selected research papers and personal reflections by Shyamgopal Karthik.">
+  <meta property="og:image" content="https://sgk98.github.io/assets/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Shyamgopal Karthik in orange and blue stickers">
+  <meta property="og:image:type" content="image/png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@ShyamgopalKart1">
+  <meta name="twitter:title" content="Research · Shyamgopal Karthik">
+  <meta name="twitter:description" content="Selected research papers and personal reflections by Shyamgopal Karthik.">
+  <meta name="twitter:image" content="https://sgk98.github.io/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="Shyamgopal Karthik in orange and blue stickers">
+  <link rel="icon" href="assets/favicon.png" type="image/png" sizes="48x48">
+  <link rel="preload" href="assets/fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a href="index.html">Shyamgopal Karthik</a>
+      <nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="research.html" aria-current="page">Research</a> <a href="notes.html">Notes</a></nav>
+    </header>
+    <main class="inner-main">
+      <h1 class="display inner-title">Research</h1>
+      <p class="research-intro">Selected papers and reflections</p>
+      <nav class="theme-nav" aria-label="Research themes">
+        <a href="#world-models" class="pill theme-pill">World models</a>
+        <a href="#inference-time-scaling" class="pill theme-pill">Inference-time scaling</a>
+        <a href="#preference-learning" class="pill theme-pill">Preference learning</a>
+        <a href="#multimodal-learning" class="pill theme-pill">Multimodal learning</a>
+      </nav>
+      <section id="world-models" class="research-group" aria-labelledby="world-models-heading">
+        <h2 id="world-models-heading" class="theme-sticker">World models</h2>
+        <p class="theme-intro">I&#39;m extremely bullish on both data-driven and graphics-based simulators for training robots.</p>
+  <article class="paper" data-theme="world-models" id="paper-mochi-2">
+    <p class="paper-year">2026</p>
+    <div>
+      <h3><a href="https://www.genmo.ai/blog/mochi2/mochi2.pdf" target="_blank" rel="noopener">Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence</a></h3>
+      <p class="paper-meta"><a href="https://www.genmo.ai/" target="_blank" rel="noopener">Genmo team</a> · Technical report</p>
+      <div class="paper-links"><a href="https://www.genmo.ai/blog/mochi2" target="_blank" rel="noopener" aria-label="project page for Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence">project page</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence">Reflection</summary>
+        <div class="reflection-copy"><p>Spent about a year working on a world action model and simulator for dexterous manipulation with a small team. I&#39;m really fond of the diffusion distillation and RL training of policies inside a world model work that I was able to lead here.</p></div>
+      </details>
+    </div>
+  </article>
+      </section>
+      <section id="inference-time-scaling" class="research-group" aria-labelledby="inference-time-scaling-heading">
+        <h2 id="inference-time-scaling-heading" class="theme-sticker">Inference-time scaling for diffusion models</h2>
+        <p class="theme-intro">How far can we get by just manipulating the noise in diffusion models?</p>
+  <article class="paper" data-theme="inference-time-scaling" id="paper-noise-optimization-diversity">
+    <p class="paper-year">2026</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2601.00090" target="_blank" rel="noopener">It’s Never Too Late: Noise Optimization for Collapse Recovery in Trained Diffusion Models</a></h3>
+      <p class="paper-meta"><a href="https://anneharrington.github.io/" target="_blank" rel="noopener">Anne Harrington</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://akoepke.github.io/" target="_blank" rel="noopener">A. Sophia Koepke</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong>, <a href="https://people.eecs.berkeley.edu/~trevor/" target="_blank" rel="noopener">Trevor Darrell</a>, <a href="https://people.eecs.berkeley.edu/~efros/" target="_blank" rel="noopener">Alexei A. Efros</a> · CVPR</p>
+      <div class="paper-links"><a href="https://akoepke.github.io/noise_optimization_diversity/" target="_blank" rel="noopener" aria-label="project page for It’s Never Too Late: Noise Optimization for Collapse Recovery in Trained Diffusion Models">project page</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on It’s Never Too Late: Noise Optimization for Collapse Recovery in Trained Diffusion Models">Reflection</summary>
+        <div class="reflection-copy"><p>In this work, we looked at using noise optimization to increase the diversity of generated samples in popular image models.</p><p>I wasn&#39;t surprised that noise optimization worked. What surprised me was that optimizing the eigenvalues of the pairwise similarity matrix produced more diverse samples than optimizing the raw similarities. That idea could apply more broadly.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="inference-time-scaling" id="paper-hypernoise">
+    <p class="paper-year">2025</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2508.09968" target="_blank" rel="noopener">Noise Hypernetworks: Amortizing Test-Time Compute in Diffusion Models</a></h3>
+      <p class="paper-meta"><a href="https://lucaeyring.com/" target="_blank" rel="noopener">Luca Eyring</a>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong>, <a href="https://scholar.google.com/citations?user=FXNJRDoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Alexey Dosovitskiy</a>, <a href="https://natanielruiz.github.io/" target="_blank" rel="noopener">Nataniel Ruiz</a><sup class="author-credit" title="Equal supervision" aria-label="Equal supervision">*</sup>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a><sup class="author-credit" title="Equal supervision" aria-label="Equal supervision">*</sup> · NeurIPS</p>
+      <div class="paper-links"><a href="https://github.com/ExplainableML/HyperNoise" target="_blank" rel="noopener" aria-label="code for Noise Hypernetworks: Amortizing Test-Time Compute in Diffusion Models">code</a> <a href="https://noisehypernetworks.github.io/" target="_blank" rel="noopener" aria-label="project page for Noise Hypernetworks: Amortizing Test-Time Compute in Diffusion Models">project page</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on Noise Hypernetworks: Amortizing Test-Time Compute in Diffusion Models">Reflection</summary>
+        <div class="reflection-copy"><p>After ReNO, the obvious question was whether we could reduce the exorbitant inference cost. We tried training a &quot;hypernetwork&quot; that could predict the optimal initial noise for diffusion models. While this worked quite nicely even on large models like FLUX, I was especially happy to see the same idea become extremely popular for <a href="https://arxiv.org/abs/2506.15799" target="_blank" rel="noopener">VLAs</a> in robotics.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="inference-time-scaling" id="paper-reno">
+    <p class="paper-year">2024</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2406.04312" target="_blank" rel="noopener">ReNO: Enhancing One-step Text-to-Image Models through Reward-based Noise Optimization</a></h3>
+      <p class="paper-meta"><a href="https://lucaeyring.com/" target="_blank" rel="noopener">Luca Eyring</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://karroth.com/" target="_blank" rel="noopener">Karsten Roth</a>, <a href="https://scholar.google.com/citations?user=FXNJRDoAAAAJ&amp;hl=en" target="_blank" rel="noopener">Alexey Dosovitskiy</a>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a> · NeurIPS</p>
+      <div class="paper-links"><a href="https://github.com/ExplainableML/ReNO" target="_blank" rel="noopener" aria-label="code for ReNO: Enhancing One-step Text-to-Image Models through Reward-based Noise Optimization">code</a> <a href="https://huggingface.co/spaces/fffiloni/ReNO" target="_blank" rel="noopener" aria-label="demo for ReNO: Enhancing One-step Text-to-Image Models through Reward-based Noise Optimization">demo</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on ReNO: Enhancing One-step Text-to-Image Models through Reward-based Noise Optimization">Reflection</summary>
+        <div class="reflection-copy"><p>Best-of-n sampling with a reward model was already a strong baseline. We wanted to go further: could we optimize the initial noise directly?</p><p>While this seemed trivial, backpropagating through the full diffusion process was expensive, suffered from exploding gradients, and didn&#39;t work particularly well.</p><p>Distilled (one-step) models turned out to be the breakthrough that we needed and truly made test-time compute work effectively in diffusion models for the first time (with the usual academic caveats).</p><p>For me, this was gratifying on a personal note, since this took over a year to finally materialize, but the results were truly worth the wait.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="inference-time-scaling" id="paper-image-select">
+    <p class="paper-year">2023</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2305.13308" target="_blank" rel="noopener">If at First You Don’t Succeed, Try, Try Again: Faithful Diffusion-based Text-to-Image Generation by Selection</a></h3>
+      <p class="paper-meta"><strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://karroth.com/" target="_blank" rel="noopener">Karsten Roth</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://mancinimassimiliano.github.io/" target="_blank" rel="noopener">Massimiliano Mancini</a>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a> · ICCV Workshop on Multimodal Foundation Models</p>
+      <div class="paper-links"><a href="https://github.com/ExplainableML/ImageSelect" target="_blank" rel="noopener" aria-label="code for If at First You Don’t Succeed, Try, Try Again: Faithful Diffusion-based Text-to-Image Generation by Selection">code</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on If at First You Don’t Succeed, Try, Try Again: Faithful Diffusion-based Text-to-Image Generation by Selection">Reflection</summary>
+        <div class="reflection-copy"><p>This was my first paper on text-to-image generation. Stable Diffusion could generate high-quality images, but following the prompt closely remained a problem.</p><p>While other methods modified attention maps during inference, we found that best-of-n sampling with a human-preference reward model was effective. This simple approach led us to explore reward models and the role of initial noise in image generation.</p></div>
+      </details>
+    </div>
+  </article>
+      </section>
+      <section id="preference-learning" class="research-group" aria-labelledby="preference-learning-heading">
+        <h2 id="preference-learning-heading" class="theme-sticker">Preference learning</h2>
+        <p class="theme-intro">I&#39;ve also enjoyed working on modeling user preferences and RLHF, especially in the context of image generation.</p>
+  <article class="paper" data-theme="preference-learning" id="paper-personalizing-individual-taste">
+    <p class="paper-year">2026</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2604.07427" target="_blank" rel="noopener">Personalizing Text-to-Image Generation to Individual Taste</a></h3>
+      <p class="paper-meta"><a href="https://scholar.google.com/citations?user=AMWsKR4AAAAJ&amp;hl=nl" target="_blank" rel="noopener">Anne-Sofie Maerten</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://scholar.google.com/citations?user=GS-RhVkAAAAJ" target="_blank" rel="noopener">Juliane Verwiebe</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong><sup class="author-credit" title="Equal advising" aria-label="Equal advising">*</sup>, <a href="https://ameya.prabhu.be/" target="_blank" rel="noopener">Ameya Prabhu</a><sup class="author-credit" title="Equal advising" aria-label="Equal advising">*</sup>, <a href="https://scholar.google.com/citations?hl=en&amp;user=BjwCO0IAAAAJ" target="_blank" rel="noopener">Johan Wagemans</a><sup class="author-credit" title="Equal advising" aria-label="Equal advising">*</sup>, <a href="https://bethgelab.org/" target="_blank" rel="noopener">Matthias Bethge</a><sup class="author-credit" title="Equal advising" aria-label="Equal advising">*</sup> · arXiv</p>
+      <div class="paper-links"><a href="https://pamela-bench.github.io/" target="_blank" rel="noopener" aria-label="project page for Personalizing Text-to-Image Generation to Individual Taste">project page</a> <a href="https://huggingface.co/datasets/bethgelab/PAMELA" target="_blank" rel="noopener" aria-label="dataset for Personalizing Text-to-Image Generation to Individual Taste">dataset</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on Personalizing Text-to-Image Generation to Individual Taste">Reflection</summary>
+        <div class="reflection-copy"><p>Much of our earlier work used reward models to improve text-to-image generation, but those models typically represent an average preference. With PAMELA, we wanted to ask a more individual question: can we generate images that a particular person will like?</p><p>We collected approximately 70,000 ratings of over 5,000 images across art, design, fashion, and cinematic photography. We used these ratings to train a reward model that predicts individual preferences, then used it to guide prompt optimization. This lets us steer generations towards different people’s tastes, even when they start with the same prompt.</p><p>And while I think future models will not require fine-tuning, I do think personalization of models remains a crucial problem to solve even today.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="preference-learning" id="paper-rankdpo">
+    <p class="paper-year">2025</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2410.18013" target="_blank" rel="noopener">Scalable Ranked Preference Optimization for Text-to-Image Generation</a></h3>
+      <p class="paper-meta"><strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong>, <a href="https://scholar.google.com/citations?user=nwjxmycAAAAJ&amp;hl=en" target="_blank" rel="noopener">Huseyin Coskun</a>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a>, <a href="https://stulyakov.com/" target="_blank" rel="noopener">Sergey Tulyakov</a>, <a href="https://alanspike.github.io/" target="_blank" rel="noopener">Jian Ren</a>, <a href="https://scholar.google.com/citations?user=bZdVsMkAAAAJ" target="_blank" rel="noopener">Anil Kag</a> · ICCV</p>
+      <div class="paper-links"><a href="https://snap-research.github.io/RankDPO/" target="_blank" rel="noopener" aria-label="project page for Scalable Ranked Preference Optimization for Text-to-Image Generation">project page</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on Scalable Ranked Preference Optimization for Text-to-Image Generation">Reflection</summary>
+        <div class="reflection-copy"><p>ReNO improved image quality at the cost of longer inference. This led us to explore direct preference optimization (DPO) as a way to improve text-to-image models during training.</p><p>The quality of public preference datasets turned out to be the main bottleneck. We generated and labeled a new dataset using newer text-to-image models and off-the-shelf reward models. Collecting rankings rather than only pairwise preferences also allowed us to develop an objective that improved on standard DPO.</p></div>
+      </details>
+    </div>
+  </article>
+      </section>
+      <section id="multimodal-learning" class="research-group" aria-labelledby="multimodal-learning-heading">
+        <h2 id="multimodal-learning-heading" class="theme-sticker">Multimodal learning</h2>
+        <p class="theme-intro">Some combination of work on interpretability, probabilistic models, and benchmarking with multimodal models.</p>
+  <article class="paper" data-theme="multimodal-learning" id="paper-posthoc-probabilistic-vlm">
+    <p class="paper-year">2026</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2412.06014" target="_blank" rel="noopener">Post-hoc Probabilistic Vision-Language Models</a></h3>
+      <p class="paper-meta"><a href="https://scholar.google.de/citations?user=4CEGXaYAAAAJ" target="_blank" rel="noopener">Anton Baumann</a>, <a href="https://ruili-pml.github.io/" target="_blank" rel="noopener">Rui Li</a>, <a href="https://marcusklasson.github.io/" target="_blank" rel="noopener">Marcus Klasson</a>, <a href="https://scholar.google.com/citations?user=35fWh2oAAAAJ" target="_blank" rel="noopener">Santeri Mentu</a>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a>, <a href="https://users.aalto.fi/~asolin/" target="_blank" rel="noopener">Arno Solin</a>, <a href="https://trappmartin.github.io/" target="_blank" rel="noopener">Martin Trapp</a> · ICLR</p>
+      <div class="paper-links"><a href="https://aaltoml.github.io/BayesVLM/" target="_blank" rel="noopener" aria-label="project page for Post-hoc Probabilistic Vision-Language Models">project page</a> <a href="https://github.com/AaltoML/BayesVLM" target="_blank" rel="noopener" aria-label="code for Post-hoc Probabilistic Vision-Language Models">code</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on Post-hoc Probabilistic Vision-Language Models">Reflection</summary>
+        <div class="reflection-copy"><p>Here, we wanted to estimate a vision-language model’s uncertainty without retraining it. The image and text embeddings do not directly tell us how certain the model is, particularly when concepts or domains shift. We used a Bayesian approximation over the model’s last layers and analytically propagated that uncertainty to cosine similarities.</p><p>We found that the resulting estimates were calibrated and interpretable. They also helped us select support sets for active learning while keeping the underlying vision-language model fixed. Personally, I was also quite happy to help find a clean theoretical formulation for a problem that I had worked on in the past.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="multimodal-learning" id="paper-sae-vlm">
+    <p class="paper-year">2025</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2504.02821" target="_blank" rel="noopener">Sparse Autoencoders Learn Monosemantic Features in Vision-Language Models</a></h3>
+      <p class="paper-meta"><a href="https://scholar.google.com/citations?hl=en&amp;user=s5FT5bIAAAAJ" target="_blank" rel="noopener">Mateusz Pach</a>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong>, <a href="https://qbouniot.github.io/" target="_blank" rel="noopener">Quentin Bouniot</a>, <a href="https://sergebelongie.github.io/" target="_blank" rel="noopener">Serge Belongie</a>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a> · NeurIPS</p>
+      <div class="paper-links"><a href="https://github.com/ExplainableML/sae-for-vlm" target="_blank" rel="noopener" aria-label="code for Sparse Autoencoders Learn Monosemantic Features in Vision-Language Models">code</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on Sparse Autoencoders Learn Monosemantic Features in Vision-Language Models">Reflection</summary>
+        <div class="reflection-copy"><p>This gave me a chance to explore mechanistic interpretability with sparse autoencoders (SAEs). What stood out to me was that we could steer multimodal LLMs using an SAE on the vision encoder, without modifying the language decoder or using supervision.</p><p>However, as the community has found out, SAEs are interesting and useful tools rather than a complete answer to the problems of safety and controllability.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="multimodal-learning" id="paper-good-crepe">
+    <p class="paper-year">2025</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2506.08227" target="_blank" rel="noopener">A Good CREPE Needs More Than Just Sugar: Investigating Biases in Compositional Vision-Language Benchmarks</a></h3>
+      <p class="paper-meta"><a href="https://vishaal27.github.io/" target="_blank" rel="noopener">Vishaal Udandarao</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://mehdidc.github.io/" target="_blank" rel="noopener">Mehdi Cherti</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong>, <a href="https://scholar.google.com/citations?user=p1FuAMkAAAAJ&amp;hl=en" target="_blank" rel="noopener">Jenia Jitsev</a>, <a href="https://samuelalbanie.com/" target="_blank" rel="noopener">Samuel Albanie</a><sup class="author-credit" title="Joint senior authorship" aria-label="Joint senior authorship">*</sup>, <a href="https://bethgelab.org/" target="_blank" rel="noopener">Matthias Bethge</a><sup class="author-credit" title="Joint senior authorship" aria-label="Joint senior authorship">*</sup> · EVAL-FOMO at CVPR</p>
+      
+      <details class="reflection">
+        <summary aria-label="Reflection on A Good CREPE Needs More Than Just Sugar: Investigating Biases in Compositional Vision-Language Benchmarks">Reflection</summary>
+        <div class="reflection-copy"><p>Vishaal, Mehdi, and I had noticed problems in vision-language benchmarks, particularly those designed to test fine-grained compositional understanding.</p><p>In several cases, baselines that ignore the image and simple heuristics outperformed vision-language models. The paper examines these shortcuts and why fixing the benchmarks is harder than it might first appear.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="multimodal-learning" id="paper-cirevl">
+    <p class="paper-year">2024</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2310.09291" target="_blank" rel="noopener">Vision-by-Language for Training-Free Compositional Image Retrieval</a></h3>
+      <p class="paper-meta"><strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://karroth.com/" target="_blank" rel="noopener">Karsten Roth</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://mancinimassimiliano.github.io/" target="_blank" rel="noopener">Massimiliano Mancini</a>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a> · ICLR</p>
+      <div class="paper-links"><a href="https://github.com/ExplainableML/Vision_by_Language" target="_blank" rel="noopener" aria-label="code for Vision-by-Language for Training-Free Compositional Image Retrieval">code</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on Vision-by-Language for Training-Free Compositional Image Retrieval">Reflection</summary>
+        <div class="reflection-copy"><p>In composed image retrieval, a query image and a text instruction describe the image to retrieve. Popular methods used training procedures similar to textual inversion to predict a pseudo-token for the query image.</p><p>We thought an off-the-shelf captioning model could provide a stronger, more interpretable signal. Our method captions the image, revises the caption using the instruction, and retrieves images with the revised text. It required no training and doubled the previous best performance on some benchmarks.</p></div>
+      </details>
+    </div>
+  </article>
+  <article class="paper" data-theme="multimodal-learning" id="paper-egocvr">
+    <p class="paper-year">2024</p>
+    <div>
+      <h3><a href="https://arxiv.org/abs/2407.16658" target="_blank" rel="noopener">EgoCVR: An Egocentric Benchmark for Fine-Grained Composed Video Retrieval</a></h3>
+      <p class="paper-meta"><a href="https://hummelth.github.io/" target="_blank" rel="noopener">Thomas Hummel</a><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <strong><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Shyamgopal Karthik</a></strong><sup class="author-credit" title="Equal contribution" aria-label="Equal contribution">*</sup>, <a href="https://lilygeorgescu.github.io/" target="_blank" rel="noopener">Mariana-Iuliana Georgescu</a>, <a href="https://www.helmholtz-munich.de/en/chc/eml/pi/zeynep-akata" target="_blank" rel="noopener">Zeynep Akata</a> · ECCV</p>
+      <div class="paper-links"><a href="https://github.com/ExplainableML/EgoCVR" target="_blank" rel="noopener" aria-label="code for EgoCVR: An Egocentric Benchmark for Fine-Grained Composed Video Retrieval">code</a></div>
+      <details class="reflection">
+        <summary aria-label="Reflection on EgoCVR: An Egocentric Benchmark for Fine-Grained Composed Video Retrieval">Reflection</summary>
+        <div class="reflection-copy"><p>Building on our work in composed image retrieval, we wanted to explore the same task for video. We found that WebVid-CoVR could often be solved from individual frames, without using the full video.</p><p>We manually curated an evaluation set from Ego4D to address this. Adapting CIReVL to video also gave us a strong training-free method, competitive with approaches trained on millions of videos.</p></div>
+      </details>
+    </div>
+  </article>
+      </section>
+      <p class="full-publications"><a href="https://scholar.google.com/citations?user=OiVCfscAAAAJ&amp;hl=en" target="_blank" rel="noopener">Full list on Google Scholar</a></p>
+    </main>
+    <footer><span>Shyamgopal Karthik</span><a href="mailto:shyamgopalkart@gmail.com">Email</a></footer>
+  </div>
+</body>
+</html>
