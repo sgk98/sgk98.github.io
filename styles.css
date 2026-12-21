@@ -86,8 +86,9 @@ h1, h2, h3, p, figure { margin: 0; }
   height: 100%;
   object-fit: cover;
 }
-.photo-hero[data-photo='beach'] .hero-photo { object-position: 38% center; }
 .photo-hero[data-photo='bigsur'] .hero-photo { object-position: 40% center; }
+.photo-hero[data-photo='ridge'] .hero-photo { object-position: 34% 5%; }
+.photo-hero[data-photo='mist'] .hero-photo { object-position: 100% 14%; }
 .pill { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: .3rem .95rem; border: 2px solid var(--ink); border-radius: 100vmax; box-shadow: 3px 3px 0 var(--ink); color: var(--ink); background: var(--paper); font-size: .9rem; font-weight: 700; text-decoration: none; }
 .pill.primary { background: var(--ink); color: var(--paper); box-shadow: 3px 3px 0 var(--orange); }
 @media (hover: hover) { .pill:hover, .pill.primary:hover { translate: 3px 3px; box-shadow: none; } }

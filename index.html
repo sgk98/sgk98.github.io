@@ -49,7 +49,7 @@
         </header>
         <script>
           (() => {
-            const photos = [["lagoon","Lost Lagoon, Vancouver","Orange sunset clouds over a lake and the Vancouver skyline"],["beach","Udupi, India","The setting sun reflected on the sea"],["sutro","Sutro Baths, San Francisco","Rocky Pacific shoreline and the pools at Sutro Baths"],["bigsur","Big Sur, California","Waves breaking beneath the cliffs of Big Sur"],["maui","Road to Hana, Maui","Palm trees and dark volcanic rocks along the blue Maui coast"]];
+            const photos = [["lagoon",1600,"Orange sunset clouds over a lake and the Vancouver skyline"],["sutro",1600,"Rocky Pacific shoreline and the pools at Sutro Baths"],["bigsur",1600,"Waves breaking beneath the cliffs of Big Sur"],["maui",1600,"Palm trees and dark volcanic rocks along the blue Maui coast"],["ridge",1268,"Sunlit green hills framed by tall trees, with blue mountain ridges in the distance"],["mist",1600,"A lone tree above rows of tea bushes on a misty hillside"]];
             const hero = document.querySelector('.photo-hero');
             const photo = new Image();
             photo.className = 'hero-photo';
@@ -57,9 +57,9 @@
             photo.sizes = 'min(100vw - clamp(2.5rem, 8vw, 5rem), 56rem)';
             function showPhoto() {
               const requested = photos.find(([id]) => location.hash === '#' + id);
-              const [id, , description] = requested ?? photos[Math.floor(Math.random() * photos.length)];
+              const [id, width, description] = requested ?? photos[Math.floor(Math.random() * photos.length)];
               const base = 'assets/photos/' + id;
-              photo.srcset = base + '-800.webp 800w, ' + base + '-960.webp 960w, ' + base + '.webp 1600w';
+              photo.srcset = base + '-800.webp 800w, ' + base + '-960.webp 960w, ' + base + '.webp ' + width + 'w';
               photo.src = base + '.webp';
               photo.alt = description;
               hero.dataset.photo = id;
