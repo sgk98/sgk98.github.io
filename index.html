@@ -26,6 +26,45 @@
   <link rel="icon" href="assets/favicon.png" type="image/png" sizes="48x48">
   <link rel="preload" href="assets/fonts/work-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    (() => {
+      const photos = [{"id":"lagoon","alt":"Orange sunset clouds over a lake and the Vancouver skyline","src":"assets/photos/lagoon.webp","avif":"assets/photos/lagoon-800.avif 800w, assets/photos/lagoon-960.avif 960w, assets/photos/lagoon-1200.avif 1200w, assets/photos/lagoon-1600.avif 1600w","webp":"assets/photos/lagoon-800.webp 800w, assets/photos/lagoon-960.webp 960w, assets/photos/lagoon.webp 1600w"},{"id":"sutro","alt":"Rocky Pacific shoreline and the pools at Sutro Baths","src":"assets/photos/sutro.webp","avif":"assets/photos/sutro-800.avif 800w, assets/photos/sutro-960.avif 960w, assets/photos/sutro-1200.avif 1200w, assets/photos/sutro-1600.avif 1600w","webp":"assets/photos/sutro-800.webp 800w, assets/photos/sutro-960.webp 960w, assets/photos/sutro.webp 1600w"},{"id":"bigsur","alt":"Waves breaking beneath the cliffs of Big Sur","src":"assets/photos/bigsur.webp","avif":"assets/photos/bigsur-800.avif 800w, assets/photos/bigsur-960.avif 960w, assets/photos/bigsur-1200.avif 1200w, assets/photos/bigsur-1600.avif 1600w","webp":"assets/photos/bigsur-800.webp 800w, assets/photos/bigsur-960.webp 960w, assets/photos/bigsur.webp 1600w"},{"id":"maui","alt":"Palm trees and dark volcanic rocks along the blue Maui coast","src":"assets/photos/maui.webp","avif":"assets/photos/maui-800.avif 800w, assets/photos/maui-960.avif 960w, assets/photos/maui-1200.avif 1200w, assets/photos/maui-1600.avif 1600w","webp":"assets/photos/maui-800.webp 800w, assets/photos/maui-960.webp 960w, assets/photos/maui.webp 1600w"},{"id":"ridge","alt":"Sunlit green hills framed by tall trees, with blue mountain ridges in the distance","src":"assets/photos/ridge.webp","avif":"assets/photos/ridge-800.avif 800w, assets/photos/ridge-960.avif 960w, assets/photos/ridge-1268.avif 1268w","webp":"assets/photos/ridge-800.webp 800w, assets/photos/ridge-960.webp 960w, assets/photos/ridge.webp 1268w"},{"id":"mist","alt":"A lone tree above rows of tea bushes on a misty hillside","src":"assets/photos/mist.webp","avif":"assets/photos/mist-800.avif 800w, assets/photos/mist-960.avif 960w, assets/photos/mist-1200.avif 1200w, assets/photos/mist-1600.avif 1600w","webp":"assets/photos/mist-800.webp 800w, assets/photos/mist-960.webp 960w, assets/photos/mist.webp 1600w"}];
+      const sizes = 'min(100vw - clamp(2.5rem, 8vw, 5rem), 56rem)';
+      const requested = () => photos.find(p => location.hash === '#' + p.id);
+      const first = requested() || photos[Math.floor(Math.random() * photos.length)];
+      const preload = document.createElement('link');
+      preload.rel = 'preload';
+      preload.as = 'image';
+      preload.type = 'image/avif';
+      preload.fetchPriority = 'high';
+      preload.imageSizes = sizes;
+      preload.imageSrcset = first.avif;
+      document.head.append(preload);
+
+      window.mountBanner = hero => {
+        const picture = document.createElement('picture');
+        const source = document.createElement('source');
+        source.type = 'image/avif';
+        source.sizes = sizes;
+        const img = new Image();
+        img.className = 'hero-photo';
+        img.fetchPriority = 'high';
+        img.sizes = sizes;
+        picture.append(source, img);
+        img.addEventListener('error', () => source.remove(), {once:true});
+        function show(p) {
+          hero.dataset.photo = p.id;
+          img.alt = p.alt;
+          source.srcset = p.avif;
+          img.srcset = p.webp;
+          img.src = p.src;
+        }
+        show(first);
+        hero.prepend(picture);
+        window.addEventListener('hashchange', () => show(requested() || first));
+      };
+    })();
+  </script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -37,7 +76,8 @@
     <main>
       <div class="intro">
         <header class="hero photo-hero" data-photo="lagoon">
-          <noscript><img class="hero-photo" src="assets/photos/lagoon.webp" srcset="assets/photos/lagoon-800.webp 800w, assets/photos/lagoon-960.webp 960w, assets/photos/lagoon.webp 1600w" sizes="min(100vw - clamp(2.5rem, 8vw, 5rem), 56rem)" alt="Orange sunset clouds over a lake and the Vancouver skyline" fetchpriority="high"></noscript>
+          <script>window.mountBanner(document.currentScript.parentElement)</script>
+          <noscript><picture><source type="image/avif" sizes="min(100vw - clamp(2.5rem, 8vw, 5rem), 56rem)" srcset="assets/photos/lagoon-800.avif 800w, assets/photos/lagoon-960.avif 960w, assets/photos/lagoon-1200.avif 1200w, assets/photos/lagoon-1600.avif 1600w"><img class="hero-photo" src="assets/photos/lagoon.webp" srcset="assets/photos/lagoon-800.webp 800w, assets/photos/lagoon-960.webp 960w, assets/photos/lagoon.webp 1600w" sizes="min(100vw - clamp(2.5rem, 8vw, 5rem), 56rem)" alt="Orange sunset clouds over a lake and the Vancouver skyline" fetchpriority="high"></picture></noscript>
           <h1 class="display"><span class="sticker">Shyamgopal</span> <span class="sticker">Karthik</span></h1>
           <nav class="contacts" aria-label="Contact and profiles">
             <a href="mailto:shyamgopalkart@gmail.com" class="pill primary">Email</a>
@@ -47,28 +87,6 @@
             <a href="https://www.linkedin.com/in/shyamgopal-karthik-6aaa88155/" target="_blank" rel="noopener" class="pill">LinkedIn</a>
           </nav>
         </header>
-        <script>
-          (() => {
-            const photos = [["lagoon",1600,"Orange sunset clouds over a lake and the Vancouver skyline"],["sutro",1600,"Rocky Pacific shoreline and the pools at Sutro Baths"],["bigsur",1600,"Waves breaking beneath the cliffs of Big Sur"],["maui",1600,"Palm trees and dark volcanic rocks along the blue Maui coast"],["ridge",1268,"Sunlit green hills framed by tall trees, with blue mountain ridges in the distance"],["mist",1600,"A lone tree above rows of tea bushes on a misty hillside"]];
-            const hero = document.querySelector('.photo-hero');
-            const photo = new Image();
-            photo.className = 'hero-photo';
-            photo.fetchPriority = 'high';
-            photo.sizes = 'min(100vw - clamp(2.5rem, 8vw, 5rem), 56rem)';
-            function showPhoto() {
-              const requested = photos.find(([id]) => location.hash === '#' + id);
-              const [id, width, description] = requested ?? photos[Math.floor(Math.random() * photos.length)];
-              const base = 'assets/photos/' + id;
-              photo.srcset = base + '-800.webp 800w, ' + base + '-960.webp 960w, ' + base + '.webp ' + width + 'w';
-              photo.src = base + '.webp';
-              photo.alt = description;
-              hero.dataset.photo = id;
-            }
-            showPhoto();
-            hero.prepend(photo);
-            window.addEventListener('hashchange', showPhoto);
-          })();
-        </script>
         <section class="home-section about" aria-labelledby="about-heading">
           <h2 id="about-heading" class="display">Hello!</h2>
           <div class="bio"><p>I am a researcher at <a href="https://unconv.ai/" target="_blank" rel="noopener">Unconventional AI</a>, where we are co-designing AI models and hardware to be 1,000× more energy-efficient than current workflows. Before that, I spent a year at <a href="https://www.genmo.ai/" target="_blank" rel="noopener">Genmo</a> developing world action models for robots (see <a href="https://www.genmo.ai/blog/mochi2" target="_blank" rel="noopener">Mochi 2</a>).</p>
